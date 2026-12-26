@@ -1,0 +1,84 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+  /* NIPARVA Brand Colors */
+  --color-ivory: #F7F0E3;
+  --color-champagne: #D9B978;
+  --color-gold: #A77B32;
+  --color-gold-dark: #805A20;
+  --color-espresso: #342719;
+  --color-beige: #E8D8BE;
+  --color-white: #FFFFFF;
+
+  /* Typography */
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Montserrat', sans-serif;
+
+  /* Global UI */
+  --bg-main: var(--color-ivory);
+  --bg-card: var(--color-white);
+  --text-primary: var(--color-espresso);
+  --text-secondary: #796B58;
+  --border-color: #E5D6BB;
+
+  /* Buttons */
+  --button-primary: var(--color-gold);
+  --button-hover: var(--color-gold-dark);
+
+  /* Effects */
+  --shadow-soft: 0 8px 30px rgba(52, 39, 25, 0.08);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+}
+
+/* Global Reset */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Global Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-espresso);
+  font-weight: 600;
+  margin-top: 0;
+}
+
+/* Global Buttons */
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+/* Global Inputs */
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+}
+
+/* Selection */
+::selection {
+  background: var(--color-champagne);
+  color: var(--color-espresso);
+}
